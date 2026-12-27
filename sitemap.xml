@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://www.bazookapaws.com/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/"/></url>
+<url><loc>https://www.bazookapaws.com/en/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/"/></url>
+<url><loc>https://www.bazookapaws.com/gizlilik/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/gizlilik/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/privacy/"/></url>
+<url><loc>https://www.bazookapaws.com/en/privacy/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/gizlilik/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/privacy/"/></url>
+<url><loc>https://www.bazookapaws.com/hesap-silme/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/hesap-silme/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/delete-account/"/></url>
+<url><loc>https://www.bazookapaws.com/en/delete-account/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/hesap-silme/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/delete-account/"/></url>
+<url><loc>https://www.bazookapaws.com/kosullar/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/kosullar/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/terms/"/></url>
+<url><loc>https://www.bazookapaws.com/en/terms/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/kosullar/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/terms/"/></url>
+</urlset>

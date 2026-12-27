@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr" data-base="./">
+<head>
+<meta charset="utf-8">
+<script>!function(n){var l=n.languages&&n.languages.length?n.languages:[n.language||'tr'];for(var i=0;i<l.length;i++)if(/^tr/i.test(l[i]))return;if(location.hash||/bot|crawl|spider|preview|facebookexternal|whatsapp|lighthouse|google/i.test(n.userAgent)||document.referrer.indexOf(location.origin+'/')===0)return;location.replace('./en/')}(navigator)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bazooka Paws | Sıra tabanlı top savaşı</title>
+<meta name="description" content="Sevimli hayvanlar, roketler ve yıkılan haritalar. Bazooka Paws, Android için 2-6 kişilik sıra tabanlı top savaşı. Ücretsiz ve reklamsız.">
+<link rel="canonical" href="https://www.bazookapaws.com/">
+<link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/">
+<link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.bazookapaws.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazooka Paws">
+<meta property="og:title" content="Bazooka Paws | Sıra tabanlı top savaşı">
+<meta property="og:description" content="Sevimli hayvanlar, roketler ve yıkılan haritalar. Bazooka Paws, Android için 2-6 kişilik sıra tabanlı top savaşı. Ücretsiz ve reklamsız.">
+<meta property="og:url" content="https://www.bazookapaws.com/">
+<meta property="og:image" content="https://www.bazookapaws.com/assets/img/paylasim-tr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4FB0EC">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="icon" href="./assets/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="preload" href="./assets/f/baloo2-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Bazooka Paws","url":"https://www.bazookapaws.com/","image":"https://www.bazookapaws.com/assets/img/icon-512.png","description":"Sevimli hayvanlar, roketler ve yıkılan haritalar. Bazooka Paws, Android için 2-6 kişilik sıra tabanlı top savaşı. Ücretsiz ve reklamsız.","genre":["Artillery","Turn-based strategy"],"gamePlatform":"Android","playMode":["SinglePlayer","MultiPlayer"],"inLanguage":["tr","en"],"author":{"@type":"Organization","name":"KM Games","email":"info@bazookapaws.com"}}</script>
+<script src="./assets/js/ayar.js" defer></script>
+<script src="./assets/js/cizim-1.js" defer></script>
+<script src="./assets/js/site.js" defer></script>
+<noscript><style>.panel,.menu-btn{display:none!important}.hero{background:linear-gradient(#4FB0EC,#9ADAF7 52%,#D9F3FB 86%,#8D5833 86%)!important}.hero .mid{bottom:90px!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#icerik">Oyunu geç, içeriğe git</a>
+<header class="hero" id="hero">
+<img class="bg far" src="./assets/b/menu_far.webp" alt=""><img class="bg isl" src="./assets/b/menu_island1.webp" alt=""><img class="bg c1" src="./assets/b/cloud1.webp" alt=""><img class="bg c2" src="./assets/b/cloud2.webp" alt=""><img class="bg c3" src="./assets/b/cloud3.webp" alt=""><img class="bg bal" src="./assets/b/menu_balloon.webp" alt=""><img class="bg mid" src="./assets/b/menu_mid.webp" alt="">
+<h1 class="sr">Bazooka Paws: sevimli hayvanlarla sıra tabanlı top savaşı</h1>
+<div class="nav">
+<a class="brand" href="./"><img src="./assets/img/icon-192.png" width="192" height="192" alt="Bazooka Paws"></a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
+<nav class="bar" id="menu" aria-label="Ana menü"><a href="#haritalar"><span class="mi" style="--n:0"></span>Haritalar</a><a href="#silahlar"><span class="mi" style="--n:1"></span>Silahlar</a><a href="#gardirop"><span class="mi" style="--n:2"></span>Gardırop</a><a href="#araclar"><span class="mi" style="--n:3"></span>Araçlar</a><a href="#sorular"><span class="mi" style="--n:4"></span>Sorular</a></nav>
+<a class="btn small sky lang" lang="en" hreflang="en" href="./en/">English</a>
+</div>
+<div class="lead"><p>Sevimli hayvanlar, roketler ve yerle bir olan haritalar. Denemek için aşağıdaki başlığı patlat.</p><a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.kmgamedev.bazookapaws">Google Play'den indir</a></div>
+<div class="plaintitle" aria-hidden="true">BAZOOKA<br>PAWS</div>
+<button id="aim" type="button" aria-label="Nişan al: ok tuşlarıyla açı ve güç, boşlukla ateş"></button>
+<canvas id="arena" aria-hidden="true"></canvas>
+<div class="panel">
+<div class="tools"><button class="btn small plain" id="hero-fix" type="button">Başlığı onar</button><button class="btn small plain" id="hero-snd" type="button" aria-pressed="false"><span>Ses kapalı</span></button><span id="hero-score" hidden></span></div>
+<div class="belt" role="group" aria-label="Silah seç"><button type="button" data-w="bazooka" aria-pressed="true" aria-label="Roket" title="Roket"><span class="wi" style="--n:0"></span></button><button type="button" data-w="grenade" aria-pressed="false" aria-label="Seken Bomba" title="Seken Bomba"><span class="wi" style="--n:1"></span></button><button type="button" data-w="cluster" aria-pressed="false" aria-label="Nar Bombası" title="Nar Bombası"><span class="wi" style="--n:2"></span></button><button type="button" data-w="airstrike" aria-pressed="false" aria-label="Martı Sürüsü" title="Martı Sürüsü"><span class="wi" style="--n:5"></span></button></div>
+<p class="sayline" id="hero-say" role="status"></p>
+</div>
+<script type="application/json" id="hero-text">{"wide":[{"t":"BAZOOKA"},{"t":"PAWS"}],"narrow":[{"t":"BAZOOKA"},{"t":"PAWS"}],"you":"Sen","watch":"İzle: başlık gerçekten yıkılıyor.","hint":"Sıra sende: basılı tut, geriye çek, bırak.","hintTouch":"Sıra sende: karakterine dokun, geriye çek, bırak.","hintStrike":"Martıların bombalayacağı yere dokun.","fly":"Uçuyor...","gulls":"Martılar geliyor!","foe":"Rakip nişan alıyor.","ko":"Nakavt!","newfoe":"Yeni rakip iniyor.","back":"Yıkıldın. Geri dönüyorsun!","score":"Nakavt: {0}","sndOn":"Ses açık","sndOff":"Ses kapalı"}</script>
+</header>
+<main id="icerik">
+<div id="under">
+<div id="drill" aria-hidden="true"><img src="./assets/v/down0.webp" alt="" loading="lazy"><img src="./assets/v/down1.webp" alt="" loading="lazy"><img src="./assets/v/down2.webp" alt="" loading="lazy"></div>
+<div class="layer dirt"><section class="soil"><div class="wrap">
+<h2>Bir maç nasıl geçer</h2><p class="intro">Sırayla oynanır. Sıra sana gelince otuz saniyen var; odayı kuran bu süreyi değiştirebilir.</p>
+<ul class="steps"><li><img src="./assets/h/1.webp" width="640" height="293" alt="" loading="lazy"><h3>Yürü ve zıpla</h3><p>İyi bir yer bul. Süren bitmeden atışını yap.</p></li><li><img src="./assets/h/2.webp" width="640" height="293" alt="" loading="lazy"><h3>Nişan al</h3><p>Parmağını geriye çek ve bırak. Ne kadar çekersen o kadar uzağa gider.</p></li><li><img src="./assets/h/3.webp" width="640" height="293" alt="" loading="lazy"><h3>Rüzgâra bak</h3><p>Üstteki gösterge rüzgârı söyler. Mermin oraya doğru kayar.</p></li><li><img src="./assets/h/4.webp" width="640" height="293" alt="" loading="lazy"><h3>Silahını seç</h3><p>Çoğu silahın sayısı sınırlı. Gökten inen paketler yenisini getirir.</p></li><li><img src="./assets/h/5.webp" width="640" height="293" alt="" loading="lazy"><h3>Araca bin</h3><p>Beş haritada cip, tank, matkap, helikopter ya da gemi topu bekler.</p></li><li><img src="./assets/h/6.webp" width="640" height="293" alt="" loading="lazy"><h3>Sona kal</h3><p>Rakiplerin canını bitir ya da onları haritadan düşür.</p></li></ul>
+<div class="shots"><img src="./assets/s/korsan.webp" width="1280" height="720" alt="Oyundan görüntü: Korsan Koyu haritasında sıra oyuncuda" loading="lazy"><img src="./assets/s/maden.webp" width="1280" height="720" alt="Oyundan görüntü: Kristal Maden haritasında matkap aracı ve karakterler" loading="lazy"></div>
+</div></section>
+<section class="soil maps" id="haritalar"><div class="wrap"><h2>Yedi harita, hepsi yıkılır</h2><p class="intro">Her patlama zemini oyar. Maçın sonunda harita başladığın harita olmaz. Resmi tutup sürükle, baştan sona gez.</p></div>
+<div id="pano" tabindex="0" role="region" aria-label="Yedi harita, hepsi yıkılır"><img src="./assets/m/pirate.webp" width="2560" height="640" alt="Korsan Koyu" loading="lazy" draggable="false"></div>
+<div class="wrap"><div class="mapbar"><div aria-live="polite"><h3 id="map-name">Korsan Koyu</h3><p id="map-desc">Gemi topları ve hazine adası</p></div>
+<div class="tabs"><button type="button" class="map-tab" aria-pressed="true" aria-label="Korsan Koyu" title="Korsan Koyu" data-map="pirate" data-name="Korsan Koyu" data-desc="Gemi topları ve hazine adası"><span style="--n:0"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Çöl Vahası" title="Çöl Vahası" data-map="oasis" data-name="Çöl Vahası" data-desc="Silahlı cipler, kum tepeleri ve ortada vaha"><span style="--n:1"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Buzul Körfezi" title="Buzul Körfezi" data-map="glacier" data-name="Buzul Körfezi" data-desc="Kar tankları, buz mağaraları ve matkaplar"><span style="--n:2"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Gök Adaları" title="Gök Adaları" data-map="sky" data-name="Gök Adaları" data-desc="Uçan adalar arasında helikopter savaşı"><span style="--n:3"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Kristal Maden" title="Kristal Maden" data-map="mine" data-name="Kristal Maden" data-desc="Yeraltında matkap araçlarıyla tünel kaz"><span style="--n:4"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Rastgele Çayır" title="Rastgele Çayır" data-map="meadow" data-name="Rastgele Çayır" data-desc="Her maçta baştan kurulur. Düşersen su var."><span style="--n:5"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Rastgele Volkan" title="Rastgele Volkan" data-map="volcano" data-name="Rastgele Volkan" data-desc="Her maçta baştan kurulur. Düşersen lav var."><span style="--n:6"></span></button></div></div></div>
+</section>
+<section class="soil" id="silahlar" style="padding-top:20px"><div class="wrap"><h2>On silah, bir deneme sahası</h2><p class="intro">Birini seç, kedi senin için denesin.</p>
+<div class="lab"><div class="stage"><canvas id="range" aria-hidden="true"></canvas></div>
+<div class="picks" role="group" aria-label="Silah seç"><button type="button" class="w-pick" aria-pressed="true" aria-label="Roket" title="Roket" data-id="bazooka" data-name="Roket" data-desc="Rüzgârla kayar, vurduğu yerde kocaman bir çukur açar. Hiç bitmez."><span class="wi" style="--n:0"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Seken Bomba" title="Seken Bomba" data-id="grenade" data-name="Seken Bomba" data-desc="Seker, yuvarlanır ve üç saniye sonra patlar. Rüzgâra aldırmaz."><span class="wi" style="--n:1"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Nar Bombası" title="Nar Bombası" data-id="cluster" data-name="Nar Bombası" data-desc="Vurunca beş küçük bombaya dağılır."><span class="wi" style="--n:2"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Çifte" title="Çifte" data-id="shotgun" data-name="Çifte" data-desc="Dümdüz gider. Bir turda iki atış hakkın var."><span class="wi" style="--n:3"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Dinamit" title="Dinamit" data-id="dynamite" data-name="Dinamit" data-desc="Ayağının dibine bırak ve kaç. Beş saniyen var."><span class="wi" style="--n:4"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Martı Sürüsü" title="Martı Sürüsü" data-id="airstrike" data-name="Martı Sürüsü" data-desc="Yeri sen göster, beş bombayı martılar bıraksın."><span class="wi" style="--n:5"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Mayın" title="Mayın" data-id="mine" data-name="Mayın" data-desc="Yere bırak ve bekle. İlk yaklaşanın altında patlar."><span class="wi" style="--n:6"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Oklava" title="Oklava" data-id="rollingpin" data-name="Oklava" data-desc="Az can götürür ama rakibi uçurur. Uçurum kenarında birebir."><span class="wi" style="--n:7"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Güdümlü Roket" title="Güdümlü Roket" data-id="homing" data-name="Güdümlü Roket" data-desc="Hedefi işaretle, roket dönüp yolunu bulsun."><span class="wi" style="--n:8"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Portal" title="Portal" data-id="teleport" data-name="Portal" data-desc="Haritada istediğin yere ışınlan. Sıranı harcar."><span class="wi" style="--n:9"></span></button></div>
+<div class="about"><div aria-live="polite"><h3 id="w-name">Roket</h3><p id="w-desc">Rüzgârla kayar, vurduğu yerde kocaman bir çukur açar. Hiç bitmez.</p></div><button type="button" class="btn small" id="w-try">Bunu başlıkta dene</button></div></div>
+</div></section>
+<svg class="edge" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#30225C" d="M0 46V22c60-18 120-4 190 4s120-22 210-16 130 24 220 18 150-26 240-20 110 26 200 22 130-26 210-20 110 14 170 6v30z"/></svg></div>
+<div class="layer cave"><section class="soil" id="gardirop"><div class="wrap"><h2>Karakterini burada giydir</h2><p class="intro">Hayvanlar ve kıyafetler oyundaki gibi hareketli. Parçaları karıştır, sonra bununla başlığı patlat.</p>
+<div class="closet"><div class="doll"><canvas id="figure" role="img" aria-label="Karakterini burada giydir"></canvas></div>
+<div><div class="slots" role="group" aria-label="Bölüm"><button type="button" class="slot" data-slot="animal" aria-pressed="true">Hayvan</button><button type="button" class="slot" data-slot="set" aria-pressed="false">Kıyafet</button><button type="button" class="slot" data-slot="hat" aria-pressed="false">Şapka</button><button type="button" class="slot" data-slot="face" aria-pressed="false">Yüz</button><button type="button" class="slot" data-slot="top" aria-pressed="false">Üst</button><button type="button" class="slot" data-slot="neck" aria-pressed="false">Boyun</button><button type="button" class="slot" data-slot="back" aria-pressed="false">Sırt</button></div>
+<div class="w-grid animal" id="w-grid"></div>
+<div class="acts"><button type="button" class="btn small" id="w-play">Bununla başlığa çık</button><button type="button" class="btn small sky" id="w-random">Rastgele</button><button type="button" class="btn small plain" id="w-save">Resmini indir</button></div><p id="w-msg" role="status"></p></div></div>
+</div></section>
+<section class="soil gar" id="araclar"><div class="wrap"><h2 style="max-width:20ch">Yanına git, bin, ateş et</h2><p class="intro">Araçlar haritada bekler, ilk binen kullanır. Denemek için birine dokun.</p></div>
+<div class="garage" tabindex="0" role="region" aria-label="Araçlar"><div><canvas id="garage-cv" aria-hidden="true"></canvas><div class="row5"><button type="button" class="veh"><strong>Silahlı Cip</strong><span>Hızlıdır, tepelerden zıplar.</span></button><button type="button" class="veh"><strong>Kar Tankı</strong><span>Ağır ama sert vurur.</span></button><button type="button" class="veh"><strong>Matkap Aracı</strong><span>Toprağın içinde tünel kazar, ucunu fırlatır.</span></button><button type="button" class="veh"><strong>Helikopter</strong><span>Düğmeyi basılı tut, yüksel.</span></button><button type="button" class="veh"><strong>Gemi Topu</strong><span>Yerinden oynamaz ama çok güçlüdür.</span></button></div></div></div>
+</section>
+<svg class="edge" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#301C26" d="M0 46V22c60-18 120-4 190 4s120-22 210-16 130 24 220 18 150-26 240-20 110 26 200 22 130-26 210-20 110 14 170 6v30z"/></svg></div>
+<div class="layer magma"><section class="soil" id="sorular"><div class="wrap"><div class="two"><div><h2>Kazanmak satılık değil</h2><ul class="facts"><li><strong>Reklam yok</strong>Maç ortasında da menüde de reklam çıkmaz.</li><li><strong>Silahlar herkese aynı</strong>Gerçek parayla alınan Pati Taşı kostüm ve hayvan içindir. Güç ya da silah vermez.</li><li><strong>Şans kutusu yok</strong>Ne aldığını almadan önce görürsün.</li><li><strong>Hesabın senin</strong>Verini nasıl kullandığımızı açıkça yazdık. Hesabını istediğin an silebilirsin. <a href="./gizlilik/">Gizlilik</a>, <a href="./hesap-silme/">hesap silme</a>.</li></ul></div>
+<div><h2>Sorular</h2><div style="margin-top:28px"><details open><summary>Hangi telefonlarda çalışır?</summary><p>Android 8 ve üstü telefon ve tabletlerde. iPhone sürümü şimdilik yok.</p></details><details><summary>Kaç kişi oynanır?</summary><p>İki ile altı kişi arasında; istersen tek tek, istersen takım halinde. Boş yerlere bot koyabilirsin.</p></details><details><summary>Arkadaşlarımla nasıl oynarım?</summary><p>Oda kur, altı haneli kodu gönder ya da arkadaş listenden davet et.</p></details><details><summary>İnternetsiz oynanır mı?</summary><p>Botlara karşı oynanır. Online maç ve mağaza için internet gerekir.</p></details><details><summary>Oyun hangi dilde?</summary><p>Türkçe ve İngilizce. Telefonunun diline göre açılır, dili Ayarlar'dan değiştirebilirsin.</p></details><details><summary>Google hesabı gerekiyor mu?</summary><p>Hayır, misafir olarak da oynayabilirsin. Google ile giriş yaparsan ilerlemen hesabına bağlanır ve yeni telefonda kaldığın yerden devam edersin. Google bilgilerini sadece seni tanımak için kullanırız.</p></details><details><summary>Ücretli mi?</summary><p>İndirmek ve oynamak ücretsiz. İsteyen gerçek parayla Pati Taşı alıp kostüm ve hayvan açabilir.</p></details></div></div></div>
+<div class="join" id="indir"><img src="./assets/w/crate.webp" alt="" loading="lazy"><div><h2>Sıra sende</h2><p>Ücretsiz ve reklamsız. Android 8 ve üstü telefon ve tabletlerde çalışır, internet yokken botlara karşı oynanır.</p></div><a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.kmgamedev.bazookapaws">Google Play'den indir</a></div>
+</div></section></div>
+</div>
+</main>
+<footer>
+<div class="waves" aria-hidden="true"></div>
+<div class="foot">
+<a class="logo" href="./"><img src="./assets/u/logo.webp" width="380" height="331" alt="Bazooka Paws" loading="lazy"></a>
+<div class="cols">
+<ul><li><a href="./gizlilik/">Gizlilik</a></li><li><a href="./kosullar/">Kullanım koşulları</a></li><li><a href="./hesap-silme/">Hesap silme</a></li></ul>
+<ul><li><a href="https://www.instagram.com/bazookapaws">Instagram</a></li><li><a href="mailto:info@bazookapaws.com">info@bazookapaws.com</a></li><li><a href="./assets/basin/bazooka-paws-basin.zip" download>Basın paketi (zip)</a></li></ul>
+</div>
+<p class="legal">© 2026 KM Games. Bazooka Paws adı, logosu ve çizimleri bize aittir. Google Play, Google LLC'nin ticari markasıdır.</p>
+</div>
+</footer>
+<script type="application/json" id="page-text">{"sets":{"pirate":"Korsan","astro":"Astronot","chef":"Aşçı","king":"Kral","pilot":"Pilot","dragon":"Ejderha","cyber":"Siber Neon","wizard":"Yıldız Büyücüsü","farmer":"Çiftçi","ballet":"Balerin","chameleon":"Bukalemun","lobster":"Kaptan Istakoz","turkeybird":"Gururlu Hindi","tapir":"Sakin Tapir","porcupine":"Oklu Kirpi","peacock":"Tavus Kuşu","phoenix":"Anka Kuşu","hummingbird":"Sinekkuşu","griffin":"Asil Grifon","diamondking":"Elmas Hükümdar","orchid":"Zarif Orkide","starwhale":"Yıldız Balinası"},"animals":{"fox":"Tilki","cat":"Kedi","bear":"Ayı","dog":"Köpek","panda":"Panda","rabbit":"Tavşan","penguin":"Penguen","raccoon":"Rakun","lion":"Aslan","tiger":"Kaplan","koala":"Koala","elephant":"Fil","axolotl":"Aksolotl","duck":"Ördek"},"slots":{"set":"Kıyafet","animal":"Hayvan","hat":"Şapka","face":"Yüz","top":"Üst","neck":"Boyun","back":"Sırt"},"none":"Yok","saveErr":"Resim bu tarayıcıda kaydedilemedi. Ekran görüntüsü alabilirsin."}</script>
+</body></html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bazooka Paws | Turn-based cannon battles</title>
+<meta name="description" content="Cute animals, rockets and maps that fall apart. Bazooka Paws is a turn-based artillery game for 2 to 6 players on Android. Free, with no ads.">
+<link rel="canonical" href="https://www.bazookapaws.com/en/">
+<link rel="alternate" hreflang="tr" href="https://www.bazookapaws.com/">
+<link rel="alternate" hreflang="en" href="https://www.bazookapaws.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.bazookapaws.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazooka Paws">
+<meta property="og:title" content="Bazooka Paws | Turn-based cannon battles">
+<meta property="og:description" content="Cute animals, rockets and maps that fall apart. Bazooka Paws is a turn-based artillery game for 2 to 6 players on Android. Free, with no ads.">
+<meta property="og:url" content="https://www.bazookapaws.com/en/">
+<meta property="og:image" content="https://www.bazookapaws.com/assets/img/paylasim-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4FB0EC">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../assets/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preload" href="../assets/f/baloo2-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Bazooka Paws","url":"https://www.bazookapaws.com/en/","image":"https://www.bazookapaws.com/assets/img/icon-512.png","description":"Cute animals, rockets and maps that fall apart. Bazooka Paws is a turn-based artillery game for 2 to 6 players on Android. Free, with no ads.","genre":["Artillery","Turn-based strategy"],"gamePlatform":"Android","playMode":["SinglePlayer","MultiPlayer"],"inLanguage":["tr","en"],"author":{"@type":"Organization","name":"KM Games","email":"info@bazookapaws.com"}}</script>
+<script src="../assets/js/ayar.js" defer></script>
+<script src="../assets/js/cizim-1.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<noscript><style>.panel,.menu-btn{display:none!important}.hero{background:linear-gradient(#4FB0EC,#9ADAF7 52%,#D9F3FB 86%,#8D5833 86%)!important}.hero .mid{bottom:90px!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#content">Skip the game, go to the content</a>
+<header class="hero" id="hero">
+<img class="bg far" src="../assets/b/menu_far.webp" alt=""><img class="bg isl" src="../assets/b/menu_island1.webp" alt=""><img class="bg c1" src="../assets/b/cloud1.webp" alt=""><img class="bg c2" src="../assets/b/cloud2.webp" alt=""><img class="bg c3" src="../assets/b/cloud3.webp" alt=""><img class="bg bal" src="../assets/b/menu_balloon.webp" alt=""><img class="bg mid" src="../assets/b/menu_mid.webp" alt="">
+<h1 class="sr">Bazooka Paws: turn-based artillery battles with cute animals</h1>
+<div class="nav">
+<a class="brand" href="../en/"><img src="../assets/img/icon-192.png" width="192" height="192" alt="Bazooka Paws"></a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="bar" id="menu" aria-label="Main"><a href="#maps"><span class="mi" style="--n:0"></span>Maps</a><a href="#weapons"><span class="mi" style="--n:1"></span>Weapons</a><a href="#wardrobe"><span class="mi" style="--n:2"></span>Wardrobe</a><a href="#vehicles"><span class="mi" style="--n:3"></span>Vehicles</a><a href="#questions"><span class="mi" style="--n:4"></span>Questions</a></nav>
+<a class="btn small sky lang" lang="tr" hreflang="tr" href="../">Türkçe</a>
+</div>
+<div class="lead"><p>Cute animals, rockets and maps that fall apart. Try it now: blow up the title below.</p><a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.kmgamedev.bazookapaws">Get it on Google Play</a></div>
+<div class="plaintitle" aria-hidden="true">BAZOOKA<br>PAWS</div>
+<button id="aim" type="button" aria-label="Aim: arrow keys set angle and power, space fires"></button>
+<canvas id="arena" aria-hidden="true"></canvas>
+<div class="panel">
+<div class="tools"><button class="btn small plain" id="hero-fix" type="button">Repair title</button><button class="btn small plain" id="hero-snd" type="button" aria-pressed="false"><span>Sound off</span></button><span id="hero-score" hidden></span></div>
+<div class="belt" role="group" aria-label="Pick a weapon"><button type="button" data-w="bazooka" aria-pressed="true" aria-label="Rocket" title="Rocket"><span class="wi" style="--n:0"></span></button><button type="button" data-w="grenade" aria-pressed="false" aria-label="Bouncing Bomb" title="Bouncing Bomb"><span class="wi" style="--n:1"></span></button><button type="button" data-w="cluster" aria-pressed="false" aria-label="Pomegranate Bomb" title="Pomegranate Bomb"><span class="wi" style="--n:2"></span></button><button type="button" data-w="airstrike" aria-pressed="false" aria-label="Seagull Squadron" title="Seagull Squadron"><span class="wi" style="--n:5"></span></button></div>
+<p class="sayline" id="hero-say" role="status"></p>
+</div>
+<script type="application/json" id="hero-text">{"wide":[{"t":"BAZOOKA"},{"t":"PAWS"}],"narrow":[{"t":"BAZOOKA"},{"t":"PAWS"}],"you":"You","watch":"Watch: the title really breaks.","hint":"Your turn: press, pull back, let go.","hintTouch":"Your turn: touch your character, pull back, let go.","hintStrike":"Tap where the seagulls should bomb.","fly":"In the air...","gulls":"Here come the seagulls!","foe":"Your rival is aiming.","ko":"Knockout!","newfoe":"A new rival is dropping in.","back":"You are down. Coming back!","score":"Knockouts: {0}","sndOn":"Sound on","sndOff":"Sound off"}</script>
+</header>
+<main id="content">
+<div id="under">
+<div id="drill" aria-hidden="true"><img src="../assets/v/down0.webp" alt="" loading="lazy"><img src="../assets/v/down1.webp" alt="" loading="lazy"><img src="../assets/v/down2.webp" alt="" loading="lazy"></div>
+<div class="layer dirt"><section class="soil"><div class="wrap">
+<h2>How a match goes</h2><p class="intro">Players take turns. You get thirty seconds each time, and whoever opens the room can change that.</p>
+<ul class="steps"><li><img src="../assets/h/1.webp" width="640" height="293" alt="" loading="lazy"><h3>Walk and jump</h3><p>Find a good spot and shoot before your time runs out.</p></li><li><img src="../assets/h/2.webp" width="640" height="293" alt="" loading="lazy"><h3>Take aim</h3><p>Pull your finger back and let go. The further you pull, the further it flies.</p></li><li><img src="../assets/h/3.webp" width="640" height="293" alt="" loading="lazy"><h3>Check the wind</h3><p>The gauge at the top shows it. Your shot will drift that way.</p></li><li><img src="../assets/h/4.webp" width="640" height="293" alt="" loading="lazy"><h3>Pick a weapon</h3><p>Most weapons are limited. Crates from the sky bring more.</p></li><li><img src="../assets/h/5.webp" width="640" height="293" alt="" loading="lazy"><h3>Grab a vehicle</h3><p>A jeep, tank, drill, helicopter or ship cannon waits on five of the maps.</p></li><li><img src="../assets/h/6.webp" width="640" height="293" alt="" loading="lazy"><h3>Be the last one</h3><p>Run your rivals out of health or knock them off the map.</p></li></ul>
+<div class="shots"><img src="../assets/s/korsan.webp" width="1280" height="720" alt="In-game view: the player's turn on the Pirate Cove map" loading="lazy"><img src="../assets/s/maden.webp" width="1280" height="720" alt="In-game view: a drill truck and characters on the Crystal Mine map" loading="lazy"></div>
+</div></section>
+<section class="soil maps" id="maps"><div class="wrap"><h2>Seven maps, all breakable</h2><p class="intro">Every blast carves the ground. The map you finish on is not the one you started on. Grab the picture and drag it from end to end.</p></div>
+<div id="pano" tabindex="0" role="region" aria-label="Seven maps, all breakable"><img src="../assets/m/pirate.webp" width="2560" height="640" alt="Pirate Cove" loading="lazy" draggable="false"></div>
+<div class="wrap"><div class="mapbar"><div aria-live="polite"><h3 id="map-name">Pirate Cove</h3><p id="map-desc">Ship cannons and a treasure island</p></div>
+<div class="tabs"><button type="button" class="map-tab" aria-pressed="true" aria-label="Pirate Cove" title="Pirate Cove" data-map="pirate" data-name="Pirate Cove" data-desc="Ship cannons and a treasure island"><span style="--n:0"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Desert Oasis" title="Desert Oasis" data-map="oasis" data-name="Desert Oasis" data-desc="Armed jeeps, dunes and an oasis in the middle"><span style="--n:1"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Glacier Bay" title="Glacier Bay" data-map="glacier" data-name="Glacier Bay" data-desc="Snow tanks, ice caves and drills"><span style="--n:2"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Sky Islands" title="Sky Islands" data-map="sky" data-name="Sky Islands" data-desc="Helicopter fights between floating islands"><span style="--n:3"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Crystal Mine" title="Crystal Mine" data-map="mine" data-name="Crystal Mine" data-desc="Dig tunnels underground with drill trucks"><span style="--n:4"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Random Meadow" title="Random Meadow" data-map="meadow" data-name="Random Meadow" data-desc="Rebuilt for every match. Fall and you hit water."><span style="--n:5"></span></button><button type="button" class="map-tab" aria-pressed="false" aria-label="Random Volcano" title="Random Volcano" data-map="volcano" data-name="Random Volcano" data-desc="Rebuilt for every match. Fall and you hit lava."><span style="--n:6"></span></button></div></div></div>
+</section>
+<section class="soil" id="weapons" style="padding-top:20px"><div class="wrap"><h2>Ten weapons, one test range</h2><p class="intro">Pick one and the cat will try it for you.</p>
+<div class="lab"><div class="stage"><canvas id="range" aria-hidden="true"></canvas></div>
+<div class="picks" role="group" aria-label="Pick a weapon"><button type="button" class="w-pick" aria-pressed="true" aria-label="Rocket" title="Rocket" data-id="bazooka" data-name="Rocket" data-desc="Drifts with the wind and leaves a big crater. Never runs out."><span class="wi" style="--n:0"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Bouncing Bomb" title="Bouncing Bomb" data-id="grenade" data-name="Bouncing Bomb" data-desc="Bounces, rolls and goes off after three seconds. Ignores the wind."><span class="wi" style="--n:1"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Pomegranate Bomb" title="Pomegranate Bomb" data-id="cluster" data-name="Pomegranate Bomb" data-desc="Splits into five small bombs when it lands."><span class="wi" style="--n:2"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Shotgun" title="Shotgun" data-id="shotgun" data-name="Shotgun" data-desc="Flies dead straight. You get two shots per turn."><span class="wi" style="--n:3"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Dynamite" title="Dynamite" data-id="dynamite" data-name="Dynamite" data-desc="Drop it at your feet and run. You have five seconds."><span class="wi" style="--n:4"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Seagull Squadron" title="Seagull Squadron" data-id="airstrike" data-name="Seagull Squadron" data-desc="You point, the seagulls drop five bombs."><span class="wi" style="--n:5"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Mine" title="Mine" data-id="mine" data-name="Mine" data-desc="Leave it on the ground and wait. It goes off under the first visitor."><span class="wi" style="--n:6"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Rolling Pin" title="Rolling Pin" data-id="rollingpin" data-name="Rolling Pin" data-desc="Little damage, huge shove. Best used near a cliff."><span class="wi" style="--n:7"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Homing Rocket" title="Homing Rocket" data-id="homing" data-name="Homing Rocket" data-desc="Mark a target and the rocket turns to find it."><span class="wi" style="--n:8"></span></button><button type="button" class="w-pick" aria-pressed="false" aria-label="Portal" title="Portal" data-id="teleport" data-name="Portal" data-desc="Jump to any spot on the map. It uses up your turn."><span class="wi" style="--n:9"></span></button></div>
+<div class="about"><div aria-live="polite"><h3 id="w-name">Rocket</h3><p id="w-desc">Drifts with the wind and leaves a big crater. Never runs out.</p></div><button type="button" class="btn small" id="w-try">Try it on the title</button></div></div>
+</div></section>
+<svg class="edge" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#30225C" d="M0 46V22c60-18 120-4 190 4s120-22 210-16 130 24 220 18 150-26 240-20 110 26 200 22 130-26 210-20 110 14 170 6v30z"/></svg></div>
+<div class="layer cave"><section class="soil" id="wardrobe"><div class="wrap"><h2>Dress your fighter right here</h2><p class="intro">Animals and costumes move just like in the game. Mix the pieces, then blow up the title in your new look.</p>
+<div class="closet"><div class="doll"><canvas id="figure" role="img" aria-label="Dress your fighter right here"></canvas></div>
+<div><div class="slots" role="group" aria-label="Category"><button type="button" class="slot" data-slot="animal" aria-pressed="true">Animal</button><button type="button" class="slot" data-slot="set" aria-pressed="false">Set</button><button type="button" class="slot" data-slot="hat" aria-pressed="false">Hat</button><button type="button" class="slot" data-slot="face" aria-pressed="false">Face</button><button type="button" class="slot" data-slot="top" aria-pressed="false">Top</button><button type="button" class="slot" data-slot="neck" aria-pressed="false">Neck</button><button type="button" class="slot" data-slot="back" aria-pressed="false">Back</button></div>
+<div class="w-grid animal" id="w-grid"></div>
+<div class="acts"><button type="button" class="btn small" id="w-play">Fight on the title</button><button type="button" class="btn small sky" id="w-random">Random</button><button type="button" class="btn small plain" id="w-save">Save the picture</button></div><p id="w-msg" role="status"></p></div></div>
+</div></section>
+<section class="soil gar" id="vehicles"><div class="wrap"><h2 style="max-width:20ch">Walk up, climb in, fire</h2><p class="intro">Vehicles wait on the map and the first one in drives. Tap one to try it.</p></div>
+<div class="garage" tabindex="0" role="region" aria-label="Vehicles"><div><canvas id="garage-cv" aria-hidden="true"></canvas><div class="row5"><button type="button" class="veh"><strong>Armed Jeep</strong><span>Fast, and it jumps off hills.</span></button><button type="button" class="veh"><strong>Snow Tank</strong><span>Slow, but it hits hard.</span></button><button type="button" class="veh"><strong>Drill Truck</strong><span>Tunnels through soil and launches its drill bit.</span></button><button type="button" class="veh"><strong>Helicopter</strong><span>Hold the button to climb.</span></button><button type="button" class="veh"><strong>Ship Cannon</strong><span>Never moves, hits like nothing else.</span></button></div></div></div>
+</section>
+<svg class="edge" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#301C26" d="M0 46V22c60-18 120-4 190 4s120-22 210-16 130 24 220 18 150-26 240-20 110 26 200 22 130-26 210-20 110 14 170 6v30z"/></svg></div>
+<div class="layer magma"><section class="soil" id="questions"><div class="wrap"><div class="two"><div><h2>Winning is not for sale</h2><ul class="facts"><li><strong>No ads</strong>Not in the menu, not between turns.</li><li><strong>Same weapons for everyone</strong>Paw Gems bought with real money are for costumes and animals. They give no power and no weapons.</li><li><strong>No loot boxes</strong>You see what you get before you buy it.</li><li><strong>Your account is yours</strong>We wrote down plainly how your data is used. You can delete your account at any time. <a href="../en/privacy/">Privacy</a>, <a href="../en/delete-account/">delete account</a>.</li></ul></div>
+<div><h2>Questions</h2><div style="margin-top:28px"><details open><summary>Which phones does it run on?</summary><p>Android 8 and newer, on phones and tablets. There is no iPhone version for now.</p></details><details><summary>How many players?</summary><p>Two to six, alone or in teams. You can fill empty seats with bots.</p></details><details><summary>How do I play with friends?</summary><p>Open a room and send the six-digit code, or invite people from your friends list.</p></details><details><summary>Can I play offline?</summary><p>Yes, against bots. Online matches and the shop need a connection.</p></details><details><summary>What language is the game in?</summary><p>English and Turkish. It follows your phone's language, and you can change it in Settings.</p></details><details><summary>Do I need a Google account?</summary><p>No, you can play as a guest. If you sign in with Google, your progress is linked to your account and you can pick up where you left off on a new phone. We only use your Google information to recognise you.</p></details><details><summary>Is it free?</summary><p>Downloading and playing are free. If you like, you can buy Paw Gems with real money to unlock costumes and animals.</p></details></div></div></div>
+<div class="join" id="download"><img src="../assets/w/crate.webp" alt="" loading="lazy"><div><h2>Your turn</h2><p>Free, with no ads. Runs on phones and tablets with Android 8 or newer, and you can play against bots without a connection.</p></div><a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.kmgamedev.bazookapaws">Get it on Google Play</a></div>
+</div></section></div>
+</div>
+</main>
+<footer>
+<div class="waves" aria-hidden="true"></div>
+<div class="foot">
+<a class="logo" href="../en/"><img src="../assets/u/logo.webp" width="380" height="331" alt="Bazooka Paws" loading="lazy"></a>
+<div class="cols">
+<ul><li><a href="../en/privacy/">Privacy</a></li><li><a href="../en/terms/">Terms of use</a></li><li><a href="../en/delete-account/">Delete account</a></li></ul>
+<ul><li><a href="https://www.instagram.com/bazookapaws">Instagram</a></li><li><a href="mailto:info@bazookapaws.com">info@bazookapaws.com</a></li><li><a href="../assets/basin/bazooka-paws-basin.zip" download>Press kit (zip)</a></li></ul>
+</div>
+<p class="legal">© 2026 KM Games. The Bazooka Paws name, logo and artwork are ours. Google Play is a trademark of Google LLC.</p>
+</div>
+</footer>
+<script type="application/json" id="page-text">{"sets":{"pirate":"Pirate","astro":"Astronaut","chef":"Chef","king":"King","pilot":"Pilot","dragon":"Dragon","cyber":"Cyber Neon","wizard":"Star Wizard","farmer":"Farmer","ballet":"Ballerina","chameleon":"Chameleon","lobster":"Captain Lobster","turkeybird":"Proud Turkey","tapir":"Calm Tapir","porcupine":"Porcupine","peacock":"Peacock","phoenix":"Phoenix","hummingbird":"Hummingbird","griffin":"Noble Griffin","diamondking":"Diamond Ruler","orchid":"Elegant Orchid","starwhale":"Star Whale"},"animals":{"fox":"Fox","cat":"Cat","bear":"Bear","dog":"Dog","panda":"Panda","rabbit":"Rabbit","penguin":"Penguin","raccoon":"Raccoon","lion":"Lion","tiger":"Tiger","koala":"Koala","elephant":"Elephant","axolotl":"Axolotl","duck":"Duck"},"slots":{"set":"Set","animal":"Animal","hat":"Hat","face":"Face","top":"Top","neck":"Neck","back":"Back"},"none":"None","saveErr":"This browser could not save the picture. You can take a screenshot instead."}</script>
+</body></html>
